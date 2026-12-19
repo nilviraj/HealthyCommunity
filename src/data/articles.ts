@@ -868,10 +868,10 @@ const articleEntries: ArticleInput[] = [
       "निरोगी सवयी",
       "पोषण",
     ],
-    updatedAt: "2026-12-06",
+    updatedAt: "2026-12-19",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "आहारातील विविधता आणि साखर व मीठ कमी करण्याबाबतची माहिती ICMR-राष्ट्रीय पोषण संस्था आणि WHO यांच्या मार्गदर्शनाशी पडताळली आहे.",
+      description: "आहारातील विविधता, साखर व मीठ आणि पॅकेटवरील पोषणमाहितीबाबतचं मार्गदर्शन ICMR-राष्ट्रीय पोषण संस्था आणि WHO यांच्या मार्गदर्शिकांशी पडताळलं आहे.",
       medicallyReviewed: false,
     },
     sections: [
@@ -907,6 +907,13 @@ const articleEntries: ArticleInput[] = [
         ],
       },
       {
+        heading: "दोन पॅकेटांची तुलना कशी कराल?",
+        paragraphs: [
+          "दुकानात दोन सारखे पदार्थ पाहत असाल, तर पॅकेटमागचा पोषणमाहितीचा तक्ता बघा. दोन्हींचे आकडे एकाच प्रमाणासाठी असावेत: खाण्याच्या पदार्थांसाठी १०० ग्रॅम, पेयांसाठी १०० मिली. एका पॅकेटवरचा ‘प्रति सर्व्हिंग’ आकडा दुसऱ्यावरच्या ‘प्रति १०० ग्रॅम’ आकड्याशी थेट तुलना करू नका.",
+          "उदाहरणार्थ, दोन बिस्किटांच्या पॅकेटांवर १०० ग्रॅममागे ‘Added sugars’ १२ आणि १८ ग्रॅम अशी नोंद असेल, तर पहिल्यात घातलेली साखर कमी आहे. खारट खाऊसाठी याच पद्धतीने ‘Sodium’ पाहा. एकच आकडा कमी असला तरी तो पदार्थ एकंदरीत चांगला आहे असं ठरत नाही. इतर घटक आणि तुम्ही प्रत्यक्षात किती खाता हेही लक्षात घ्या.",
+        ]
+      },
+      {
         heading: "उद्याच्या जेवणात एक बदल करून पाहा",
         paragraphs: [
           "उद्या भाकरी-भाजी असेल तर त्यासोबत मटकीची उसळ घ्या. वरण-भात असेल तर एक भाजी जोडा. जेवण वेगळं बनवण्यापेक्षा नेहमीच्या ताटात एक पदार्थ जोडणं सोपं पडतं.",
@@ -931,6 +938,11 @@ const articleEntries: ArticleInput[] = [
         title: "Dietary Guidelines for Indians (2024), Guideline 1: Eat a variety of foods",
         publisher: "ICMR – National Institute of Nutrition",
         url: "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf#page=18",
+      },
+      {
+        title: "Dietary Guidelines for Indians (2024), Guideline 17: Read information on food labels",
+        publisher: "ICMR – National Institute of Nutrition",
+        url: "https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI07052024P.pdf#page=124",
       },
       {
         title: "Healthy diet",
