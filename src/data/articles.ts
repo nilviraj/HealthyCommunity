@@ -1231,10 +1231,10 @@ const articleEntries: ArticleInput[] = [
       "व्यायाम",
       "रक्तदाब"
     ],
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-22",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "व्यायामाचे प्रकार, तीव्रता आणि हृदयाचा आजार असल्यास घ्यायची काळजी यांची माहिती WHO, CDC आणि American Heart Association यांच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
+      description: "व्यायामाचे प्रकार, तीव्रता, धोक्याची चिन्हं आणि हृदयाचा आजार असल्यास घ्यायची काळजी यांची माहिती WHO, CDC आणि American Heart Association यांच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     content: [
@@ -1257,6 +1257,13 @@ const articleEntries: ArticleInput[] = [
         heading: "रोज ठरावीक मिनिटे करावीच लागतात का?",
         paragraphs: [
           "WHO च्या सर्वसाधारण प्रौढांसाठीच्या मार्गदर्शनात आठवड्याला १५० ते ३०० मिनिटे मध्यम तीव्रतेची हालचाल किंवा त्यासमान अधिक तीव्र हालचाल सुचवली आहे. हे आठवड्याचे लक्ष्य आहे, पहिल्याच दिवशी गाठायचा नियम नाही. कमी वेळाची हालचालही निष्क्रिय बसण्यापेक्षा चांगली सुरुवात ठरू शकते."
+        ]
+      },
+      {
+        heading: "व्यायाम करताना कोणती चिन्हं दुर्लक्ष करू नयेत?",
+        paragraphs: [
+          "नेहमीपेक्षा खूप दम लागणे, छातीत दुखणे किंवा दडपण जाणवणे, चक्कर येणे किंवा हृदयाची धडधड अचानक अनियमित होणे अशी लक्षणं व्यायामादरम्यान किंवा नंतर जाणवली, तर व्यायाम थांबवा. बोलता येत असेल तरी ही चिन्हं दुर्लक्ष करू नका.",
+          "छातीत नव्याने वेदना किंवा दडपण, तीव्र श्वास घेण्याचा त्रास किंवा बेशुद्ध पडणे ही तातडीच्या मदतीची चिन्हं आहेत. छातीच्या त्रासासोबत थंड घाम, मळमळ किंवा हात, पाठ अथवा जबड्यात वेदना असू शकतात. अशी लक्षणं असल्यास वाट न पाहता आपत्कालीन वैद्यकीय मदत घ्या (भारतामध्ये ११२). इतर असामान्य लक्षणांसाठीही डॉक्टरांशी तातडीने संपर्क साधा; त्यांच्या मार्गदर्शनाशिवाय व्यायाम पुन्हा सुरू करू नका."
         ]
       },
       {
@@ -1288,6 +1295,21 @@ const articleEntries: ArticleInput[] = [
         title: "How to Measure Physical Activity Intensity",
         publisher: "Centers for Disease Control and Prevention (CDC)",
         url: "https://www.cdc.gov/physical-activity-basics/measuring/index.html"
+      },
+      {
+        title: "Develop a Physical Activity Plan for You",
+        publisher: "American Heart Association",
+        url: "https://www.heart.org/en/health-topics/cardiac-rehab/getting-physically-active/develop-a-physical-activity-plan-for-you"
+      },
+      {
+        title: "Warning Signs of a Heart Attack",
+        publisher: "American Heart Association",
+        url: "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      },
+      {
+        title: "Emergency Response Support System (ERSS)",
+        publisher: "Ministry of Home Affairs, Government of India",
+        url: "https://www.mha.gov.in/emergency-response-support-system-erss/"
       },
       {
         title: "Getting Physically Active",
