@@ -978,13 +978,13 @@ const articleEntries: ArticleInput[] = [
     slug: "stress-management-marathi",
     title: "तणाव कमी करण्याचे सोपे उपाय: रोजच्या सवयी आणि मदत कधी घ्यावी?",
     seoTitle: "तणाव कमी करण्याचे सोपे उपाय आणि मदत कधी घ्यावी?",
-    excerpt: "कामाचा किंवा घरचा ताण वाढला की काय करावे? आजूबाजूच्या गोष्टींकडे लक्ष देण्याचा छोटा सराव, रोजच्या सवयी आणि मदत कधी घ्यावी हे जाणून घ्या.",
+    excerpt: "कामाचा किंवा घरचा ताण वाढला की काय करावे? आजूबाजूच्या गोष्टींकडे लक्ष देण्याचा छोटा सराव, रोजच्या सवयी आणि मोफत समुपदेशन कुठे मिळेल हे जाणून घ्या.",
     category: "जीवनशैली",
     tags: ["तणाव", "मन", "आरोग्य"],
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "लेखातील माहिती WHO आणि NHS यांच्या सार्वजनिक मार्गदर्शनाशी संपादकीय पातळीवर पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
+      description: "लेखातील माहिती WHO, NHS आणि भारताच्या आरोग्य मंत्रालयाच्या Tele-MANAS मार्गदर्शनाशी संपादकीय पातळीवर पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false,
     },
     content: [
@@ -1019,6 +1019,8 @@ const articleEntries: ArticleInput[] = [
         heading: "मदत कधी घ्यावी?",
         paragraphs: [
           "ताण हाताळणं कठीण वाटत असेल किंवा झोप, काम, अभ्यास किंवा घरची कामं यांवर त्याचा परिणाम टिकून राहत असेल, तर डॉक्टर किंवा मानसिक आरोग्य तज्ज्ञाशी बोला. रोजच्या सवयी आधार देऊ शकतात, पण त्या व्यावसायिक मदतीची जागा घेत नाहीत.",
+          "कुठून मदत घ्यावी हे समजत नसेल, तर भारत सरकारच्या टेली-मानस (Tele-MANAS) सेवेशी १४४१६ (14416) या मोफत क्रमांकावर संपर्क साधू शकता. दिवसा किंवा रात्री कधीही समुपदेशकाशी बोलता येतं. गरजेनुसार पुढील मदत कुठे घेता येईल याबद्दलही मार्गदर्शन मिळू शकतं.",
+          "स्वतःला इजा करण्याचे किंवा आत्महत्येचे विचार येत असतील, तर एकट्याने हा त्रास सहन करू नका. विश्वासू व्यक्तीला लगेच सांगा आणि तातडीने व्यावसायिक मदत घ्या. स्वतःच्या किंवा इतरांच्या जीवाला तातडीचा धोका असेल किंवा गंभीर इजा झाली असेल, तर वाट न पाहता ११२ (112) वर संपर्क साधा किंवा जवळच्या रुग्णालयाच्या आपत्कालीन विभागात जा.",
         ],
       },
     ],
@@ -1044,6 +1046,21 @@ const articleEntries: ArticleInput[] = [
         title: "Get help with stress",
         publisher: "NHS",
         url: "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      },
+      {
+        title: "Tele-MANAS: Psychological distress and stress support",
+        publisher: "Ministry of Health and Family Welfare, Government of India",
+        url: "https://telemanas.mohfw.gov.in/mental-health/distress",
+      },
+      {
+        title: "Tele-MANAS: Mental health emergencies",
+        publisher: "Ministry of Health and Family Welfare, Government of India",
+        url: "https://telemanas.mohfw.gov.in/mental-health/emergency",
+      },
+      {
+        title: "Emergency Response Support System (ERSS)",
+        publisher: "Ministry of Home Affairs, Government of India",
+        url: "https://www.mha.gov.in/sites/default/files/AREnglish_24032026.pdf#page=301",
       },
     ],
   },
