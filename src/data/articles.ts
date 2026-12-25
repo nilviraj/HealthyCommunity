@@ -1361,20 +1361,31 @@ const articleEntries: ArticleInput[] = [
     slug: "exercise-age-wise-marathi",
     title: "वयानुसार शारीरिक हालचाल: मुलं, प्रौढ आणि ज्येष्ठांसाठी मार्गदर्शन",
     seoTitle: "वयानुसार व्यायाम: मुलं, प्रौढ आणि ज्येष्ठ",
-    excerpt: "५ ते १७ वर्षांची मुलं, प्रौढ आणि ६५ वर्षांवरील ज्येष्ठ यांच्यासाठी हालचालीची उद्दिष्टं कशी वेगळी आहेत ते उदाहरणांसह समजून घ्या.",
+    excerpt: "लहान बाळं, मुलं, प्रौढ आणि ६५ वर्षांवरील ज्येष्ठ यांच्यासाठी हालचालीची उद्दिष्टं कशी वेगळी आहेत ते उदाहरणांसह समजून घ्या.",
     category: "व्यायाम",
     tags: [
       "वयानुसार व्यायाम",
       "शारीरिक हालचाल",
       "तोलाचा सराव"
     ],
-    updatedAt: "2026-12-12",
+    updatedAt: "2026-12-25",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "वयोगटानुसार हालचालीची उद्दिष्टं आणि ज्येष्ठांसाठी तोलाच्या सरावाचं महत्त्व WHO आणि CDC यांच्या मार्गदर्शनाशी पडताळलं आहे.",
+      description: "पाच वर्षांखालील मुलांसह विविध वयोगटांतील हालचालीची उद्दिष्टं आणि ज्येष्ठांसाठी तोलाचा सराव WHO आणि CDC यांच्या मार्गदर्शनाशी पडताळले आहेत. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     sections: [
+      {
+        heading: "पाच वर्षांखालील मुलं: खेळातून रोजची हालचाल",
+        paragraphs: [
+          "WHO च्या निरोगी लहान मुलांसाठीच्या मार्गदर्शनानुसार या वयात ठरावीक व्यायामापेक्षा वयानुसार मोकळेपणाने खेळणं महत्त्वाचं आहे. दिवसभरात थोड्या थोड्या वेळाने हालचालीची संधी द्या."
+        ],
+        items: [
+          { title: "एक वर्षापेक्षा लहान बाळं", description: "दिवसातून अनेकदा मोठ्यांच्या देखरेखीखाली जमिनीवर खेळू द्या. अजून स्वतः एका ठिकाणाहून दुसरीकडे जाऊ न शकणाऱ्या बाळाला जागं असताना देखरेखीखाली थोडा थोडा वेळ पोटावर ठेवून खेळण्याची संधी द्या; दिवसात मिळून किमान ३० मिनिटं ही WHO ची शिफारस आहे. झोपताना मात्र बाळाला पाठीवर झोपवा." },
+          { title: "१ ते २ वर्षं", description: "दिवसभरात मिळून किमान १८० मिनिटं वेगवेगळ्या प्रकारची हालचाल, हलक्या ते मध्यम आणि जोरदार खेळांसह, सुचवली आहे. सुरक्षित जागेत चालणं किंवा मोठा चेंडू ढकलणं यांसारख्या वयानुसार खेळांचा त्यात समावेश होऊ शकतो." },
+          { title: "३ ते ४ वर्षं", description: "दिवसभरात मिळून किमान १८० मिनिटं हालचाल; त्यापैकी किमान ६० मिनिटं मध्यम ते जोरदार हालचाल, जसं धावणं किंवा नाचणं. सगळी हालचाल एकाच वेळी करायची नाही." }
+        ]
+      },
       {
         heading: "५ ते १७ वर्षं: खेळातून हालचाल",
         paragraphs: [
@@ -1396,7 +1407,7 @@ const articleEntries: ArticleInput[] = [
       {
         heading: "घरातल्या प्रत्येकासाठी एकच नियम नको",
         paragraphs: [
-          "मुलासाठी आवडीचा मैदानी खेळ, प्रौढासाठी सोयीच्या वेळी चालणं आणि ज्येष्ठांसाठी क्षमतेनुसार हालचाल, अशी वेगवेगळी निवड करा. सगळ्यांनी एकाच वेगाने किंवा तेवढाच वेळ हलण्याची गरज नाही. या लेखात ५ वर्षांखालील मुलांची उद्दिष्टं दिलेली नाहीत; त्यांच्यासाठी WHO चं स्वतंत्र मार्गदर्शन आहे."
+          "मुलासाठी आवडीचा मैदानी खेळ, प्रौढासाठी सोयीच्या वेळी चालणं आणि ज्येष्ठांसाठी क्षमतेनुसार हालचाल, अशी वेगवेगळी निवड करा. सगळ्यांनी एकाच वेगाने किंवा तेवढाच वेळ हलण्याची गरज नाही. मुलांच्या आरोग्याची किंवा वाढीची विशेष अडचण असल्यास कोणता खेळ सुरक्षित आहे ते बालरोगतज्ज्ञांना विचारा."
         ]
       }
     ],
@@ -1413,6 +1424,21 @@ const articleEntries: ArticleInput[] = [
       }
     ],
     references: [
+      {
+        title: "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+        publisher: "World Health Organization (WHO)",
+        url: "https://www.who.int/publications/i/item/9789241550536"
+      },
+      {
+        title: "Physical activity recommendations by age",
+        publisher: "World Health Organization Regional Office for Europe",
+        url: "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
+      },
+      {
+        title: "Making sure newborns and children under 5 years sleep safely",
+        publisher: "World Health Organization (WHO)",
+        url: "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/making-sure-newborns-and-children-under-5-years-sleep-safely"
+      },
       {
         title: "WHO guidelines on physical activity and sedentary behaviour",
         publisher: "World Health Organization (WHO)",
