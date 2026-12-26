@@ -494,10 +494,10 @@ const articleEntries: ArticleInput[] = [
       "चालणे",
       "व्यायामाची सुरुवात"
     ],
-    updatedAt: "2026-12-11",
+    updatedAt: "2026-12-26",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "चालण्याची सुरुवात आणि व्यायामापूर्वीची खबरदारी CDC व अमेरिकन डायबिटीज असोसिएशनच्या मार्गदर्शनाशी पडताळली आहे.",
+      description: "चालण्याची सुरुवात, पायांची काळजी आणि व्यायामापूर्वीची खबरदारी CDC, NIDDK व अमेरिकन डायबिटीज असोसिएशनच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     content: [
@@ -525,6 +525,13 @@ const articleEntries: ArticleInput[] = [
         ]
       },
       {
+        heading: "चालताना आणि चालून आल्यावर पायांची काळजी",
+        paragraphs: [
+          "मधुमेहामुळे काही लोकांच्या पायांची संवेदना कमी होऊ शकते. पायाला जखम किंवा फोड आला तरी तो दुखेलच असं नाही. त्यामुळे घरात किंवा बाहेर अनवाणी चालू नका. चालायला जाताना पायाला नीट बसणारे, न घासणारे बूट आणि मोजे वापरा. बुटात खडा किंवा दुसरी टोचणारी वस्तू नाही ना, ते आधी पाहा.",
+          "दररोज पायांची त्वचा, तळपाय आणि बोटांमधली जागा नीट पाहा. ही सवय लक्षात राहण्यासाठी संध्याकाळी बूट काढल्यावर पाय पाहू शकता. तळपाय दिसत नसेल तर आरसा वापरा किंवा घरच्यांची मदत घ्या. नवीन फोड, जखम, सूज किंवा त्वचेच्या रंगात बदल दिसला तर पुढच्या नियमित भेटीची वाट न पाहता लगेच डॉक्टरांशी संपर्क साधा. दुखत नाही म्हणून दुर्लक्ष करू नका."
+        ]
+      },
+      {
         heading: "हलका सराव म्हणजे पूर्ण व्यायामयोजना नाही",
         paragraphs: [
           "थोडं चालणं हा पहिला टप्पा आहे. श्वासाचा सराव किंवा अंग ताणण्याचे व्यायाम हा चालण्यासारख्या हालचालीचा पर्याय नाहीत. चालण्याव्यतिरिक्त कोणते प्रकार आहेत, हे समजून घेण्यासाठी खालील मधुमेह आणि व्यायामाचा मार्गदर्शक वाचा."
@@ -548,6 +555,16 @@ const articleEntries: ArticleInput[] = [
         title: "Get Active",
         publisher: "Centers for Disease Control and Prevention (CDC)",
         url: "https://www.cdc.gov/diabetes/living-with/physical-activity.html"
+      },
+      {
+        title: "Your Feet and Diabetes",
+        publisher: "Centers for Disease Control and Prevention (CDC)",
+        url: "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+      },
+      {
+        title: "Diabetes & Foot Problems",
+        publisher: "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
       },
       {
         title: "See Your Doctor",
@@ -655,7 +672,7 @@ const articleEntries: ArticleInput[] = [
       "मधुमेह",
       "रक्तातील साखर",
     ],
-    updatedAt: "2026-12-04",
+    updatedAt: "2026-12-21",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
       description: "झोप, रक्तातील साखर आणि झोपेत श्वास अडखळण्याची लक्षणे यांबाबतची माहिती CDC आणि अमेरिकेच्या राष्ट्रीय हृदय, फुफ्फुस व रक्त संस्थेच्या मार्गदर्शनाशी तपासली आहे.",
@@ -671,7 +688,7 @@ const articleEntries: ArticleInput[] = [
       {
         heading: "किती तास झोप घ्यावी?",
         paragraphs: [
-          "CDC नुसार, १८ ते ६० वयोगटातील प्रौढांनी दररोज किमान ७ तास झोप घ्यावी. वयानुसार शिफारस बदलते. किती तास झोप झाली याबरोबरच झोप वारंवार तुटते का आणि उठल्यावर ताजेतवाने वाटते का, हेही महत्त्वाचे आहे.",
+          "CDC नुसार, १८ ते ६० वयोगटातील प्रौढांनी दररोज किमान ७ तास झोप घ्यावी. ६१ ते ६४ वयोगटासाठी ७ ते ९ तास, तर ६५ वर्षे आणि त्यापुढील वयासाठी ७ ते ८ तासांची शिफारस आहे. किती तास झोप झाली याबरोबरच झोप वारंवार तुटते का आणि उठल्यावर ताजेतवाने वाटते का, हेही महत्त्वाचे आहे.",
         ]
       },
       {
@@ -694,7 +711,8 @@ const articleEntries: ArticleInput[] = [
       {
         heading: "डॉक्टरांशी कधी बोलावे?",
         paragraphs: [
-          "वारंवार मोठ्याने घोरणे, झोपेत श्वास थांबून पुन्हा सुरू होत असल्याचे घरच्यांना दिसणे किंवा दिवसा खूप झोप येणे ही स्लीप ॲपनियाची लक्षणे असू शकतात. अशी लक्षणे दिसत असतील किंवा झोपेचा त्रास वारंवार होत असेल, तर डॉक्टरांशी बोला.",
+          "वारंवार मोठ्याने घोरणे, झोपेत श्वास थांबून पुन्हा सुरू होत असल्याचे घरच्यांना दिसणे किंवा दिवसा खूप झोप येणे ही स्लीप ॲपनियाची लक्षणे असू शकतात. अशी लक्षणे दिसत असतील किंवा झोपेचा त्रास वारंवार होत असेल, तर डॉक्टरांशी बोला. भेटीसाठी झोपेची छोटी नोंद उपयोगी पडू शकते. पण ती पूर्ण होईपर्यंत भेट पुढे ढकलू नका.",
+          "नोंदीत झोपायला गेल्याची व सकाळी उठल्याची वेळ, रात्री जाग आली का, दिवसा डुलकी लागली का आणि चहा-कॉफी कधी घेतली ते लिहा. घरच्यांना मोठ्याने घोरणं किंवा श्वास थांबून पुन्हा सुरू झाल्याचं जाणवलं असेल, तर तेही डॉक्टरांना सांगा.",
         ]
       },
     ],
@@ -731,17 +749,17 @@ const articleEntries: ArticleInput[] = [
   {
     slug: "healthy-lifestyle-basics-marathi",
     title: "निरोगी जीवनशैली म्हणजे काय?",
-    excerpt: "निरोगी जीवनशैलीची सुरुवात घरच्या जेवणातून, रोजच्या हालचालीतून आणि नियमित झोपेतून कशी करावी? या आठवड्यासाठी एक छोटा बदल निवडा.",
+    excerpt: "घरचं संतुलित जेवण, रोजची हालचाल, नियमित झोप आणि तंबाखूपासून दूर राहणं. निरोगी जीवनशैलीसाठी या आठवड्यात एक छोटा बदल निवडा.",
     category: "जीवनशैली",
     tags: [
       "जीवनशैली",
       "आरोग्य",
       "सवयी"
     ],
-    updatedAt: "2026-12-08",
+    updatedAt: "2026-12-23",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "आहार, हालचाल आणि झोप याबाबतची माहिती ICMR-NIN, WHO आणि CDC यांच्या सार्वजनिक मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
+      description: "आहार, हालचाल, झोप आणि तंबाखूचे धोके याबाबतची माहिती ICMR-NIN, WHO, CDC आणि भारताच्या राष्ट्रीय तंबाखू नियंत्रण कार्यक्रमाच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     content: [
@@ -766,9 +784,16 @@ const articleEntries: ArticleInput[] = [
         ]
       },
       {
+        heading: "तंबाखूपासून दूर राहा",
+        paragraphs: [
+          "बिडी किंवा सिगारेट ओढणंच नव्हे, तर गुटखा आणि चघळायची तंबाखूही आरोग्यासाठी हानिकारक आहेत. तंबाखूच्या वापरामुळे कर्करोग, हृदयविकार आणि इतर गंभीर आजारांचा धोका वाढतो. घरात आणि गाडीत धूम्रपान करू नका. दुसऱ्याच्या धूम्रपानाचा धूर श्वासातून शरीरात जाणंही आरोग्यासाठी हानिकारक आहे.",
+          "तंबाखू सोडणं कठीण वाटत असेल तर मदत घ्यायला संकोच करू नका. भारताच्या राष्ट्रीय तंबाखू नियंत्रण कार्यक्रमाच्या १८००-११-२३५६ या मोफत दूरध्वनी क्रमांकावर तंबाखू सोडण्यासाठी समुपदेशन मिळतं. जवळच्या सरकारी आरोग्य केंद्रात तंबाखू सोडण्यासाठी उपलब्ध मदतीबद्दलही विचारू शकता."
+        ]
+      },
+      {
         heading: "या आठवड्यासाठी एक छोटा प्रयोग",
         paragraphs: [
-          "एकच बदल निवडा आणि तो आधीपासूनच्या सवयीला जोडा. उदाहरणार्थ, ‘सायंकाळचा चहा झाला की मी घराजवळ थोडं फिरेन.’ चालणं शक्य नसेल तर जेवणात भाजी जोडणं किंवा झोपेची वेळ ठरवणं निवडा.",
+          "एकच बदल निवडा आणि तो आधीपासूनच्या सवयीला जोडा. उदाहरणार्थ, ‘सायंकाळचा चहा झाला की मी घराजवळ थोडं फिरेन.’ चालणं शक्य नसेल तर जेवणात भाजी जोडणं किंवा झोपेची वेळ ठरवणं निवडा. तंबाखू सोडायची असेल तर समुपदेशनासाठी फोन करणं हेही पहिलं पाऊल ठरू शकतं.",
           "तो बदल जमला त्या दिवशी कॅलेंडरवर खूण करा. आठवड्याच्या शेवटी कोणत्या दिवशी तो सहज जमला ते पाहा. एखादा दिवस चुकला तरी सगळं पुन्हा सुरू करण्याची गरज नाही; पुढच्या संधीला ती सवय करा."
         ]
       }
@@ -805,6 +830,21 @@ const articleEntries: ArticleInput[] = [
         title: "About Sleep",
         publisher: "Centers for Disease Control and Prevention (CDC)",
         url: "https://www.cdc.gov/sleep/about/"
+      },
+      {
+        title: "Tobacco and nicotine",
+        publisher: "World Health Organization (WHO)",
+        url: "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+      },
+      {
+        title: "Tobacco in India",
+        publisher: "World Health Organization (WHO)",
+        url: "https://www.who.int/india/health-topics/tobacco/"
+      },
+      {
+        title: "National Tobacco Quit Line Services",
+        publisher: "Ministry of Health and Family Welfare, Government of India",
+        url: "https://ntcp.mohfw.gov.in/national_tobacco_quit_line_services"
       }
     ]
   },
@@ -955,13 +995,13 @@ const articleEntries: ArticleInput[] = [
     slug: "stress-management-marathi",
     title: "तणाव कमी करण्याचे सोपे उपाय: रोजच्या सवयी आणि मदत कधी घ्यावी?",
     seoTitle: "तणाव कमी करण्याचे सोपे उपाय आणि मदत कधी घ्यावी?",
-    excerpt: "कामाचा किंवा घरचा ताण वाढला की काय करावे? आजूबाजूच्या गोष्टींकडे लक्ष देण्याचा छोटा सराव, रोजच्या सवयी आणि मदत कधी घ्यावी हे जाणून घ्या.",
+    excerpt: "कामाचा किंवा घरचा ताण वाढला की काय करावे? आजूबाजूच्या गोष्टींकडे लक्ष देण्याचा छोटा सराव, रोजच्या सवयी आणि मोफत समुपदेशन कुठे मिळेल हे जाणून घ्या.",
     category: "जीवनशैली",
     tags: ["तणाव", "मन", "आरोग्य"],
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-24",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "लेखातील माहिती WHO आणि NHS यांच्या सार्वजनिक मार्गदर्शनाशी संपादकीय पातळीवर पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
+      description: "लेखातील माहिती WHO, NHS आणि भारताच्या आरोग्य मंत्रालयाच्या Tele-MANAS मार्गदर्शनाशी संपादकीय पातळीवर पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false,
     },
     content: [
@@ -996,6 +1036,8 @@ const articleEntries: ArticleInput[] = [
         heading: "मदत कधी घ्यावी?",
         paragraphs: [
           "ताण हाताळणं कठीण वाटत असेल किंवा झोप, काम, अभ्यास किंवा घरची कामं यांवर त्याचा परिणाम टिकून राहत असेल, तर डॉक्टर किंवा मानसिक आरोग्य तज्ज्ञाशी बोला. रोजच्या सवयी आधार देऊ शकतात, पण त्या व्यावसायिक मदतीची जागा घेत नाहीत.",
+          "कुठून मदत घ्यावी हे समजत नसेल, तर भारत सरकारच्या टेली-मानस (Tele-MANAS) सेवेशी १४४१६ (14416) या मोफत क्रमांकावर संपर्क साधू शकता. दिवसा किंवा रात्री कधीही समुपदेशकाशी बोलता येतं. गरजेनुसार पुढील मदत कुठे घेता येईल याबद्दलही मार्गदर्शन मिळू शकतं.",
+          "स्वतःला इजा करण्याचे किंवा आत्महत्येचे विचार येत असतील, तर एकट्याने हा त्रास सहन करू नका. विश्वासू व्यक्तीला लगेच सांगा आणि तातडीने व्यावसायिक मदत घ्या. स्वतःच्या किंवा इतरांच्या जीवाला तातडीचा धोका असेल किंवा गंभीर इजा झाली असेल, तर वाट न पाहता ११२ (112) वर संपर्क साधा किंवा जवळच्या रुग्णालयाच्या आपत्कालीन विभागात जा.",
         ],
       },
     ],
@@ -1021,6 +1063,21 @@ const articleEntries: ArticleInput[] = [
         title: "Get help with stress",
         publisher: "NHS",
         url: "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/stress/",
+      },
+      {
+        title: "Tele-MANAS: Psychological distress and stress support",
+        publisher: "Ministry of Health and Family Welfare, Government of India",
+        url: "https://telemanas.mohfw.gov.in/mental-health/distress",
+      },
+      {
+        title: "Tele-MANAS: Mental health emergencies",
+        publisher: "Ministry of Health and Family Welfare, Government of India",
+        url: "https://telemanas.mohfw.gov.in/mental-health/emergency",
+      },
+      {
+        title: "Emergency Response Support System (ERSS)",
+        publisher: "Ministry of Home Affairs, Government of India",
+        url: "https://www.mha.gov.in/sites/default/files/AREnglish_24032026.pdf#page=301",
       },
     ],
   },
@@ -1230,10 +1287,10 @@ const articleEntries: ArticleInput[] = [
       "व्यायाम",
       "रक्तदाब"
     ],
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-22",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "व्यायामाचे प्रकार, तीव्रता आणि हृदयाचा आजार असल्यास घ्यायची काळजी यांची माहिती WHO, CDC आणि American Heart Association यांच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
+      description: "व्यायामाचे प्रकार, तीव्रता, धोक्याची चिन्हं आणि हृदयाचा आजार असल्यास घ्यायची काळजी यांची माहिती WHO, CDC आणि American Heart Association यांच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     content: [
@@ -1256,6 +1313,13 @@ const articleEntries: ArticleInput[] = [
         heading: "रोज ठरावीक मिनिटे करावीच लागतात का?",
         paragraphs: [
           "WHO च्या सर्वसाधारण प्रौढांसाठीच्या मार्गदर्शनात आठवड्याला १५० ते ३०० मिनिटे मध्यम तीव्रतेची हालचाल किंवा त्यासमान अधिक तीव्र हालचाल सुचवली आहे. हे आठवड्याचे लक्ष्य आहे, पहिल्याच दिवशी गाठायचा नियम नाही. कमी वेळाची हालचालही निष्क्रिय बसण्यापेक्षा चांगली सुरुवात ठरू शकते."
+        ]
+      },
+      {
+        heading: "व्यायाम करताना कोणती चिन्हं दुर्लक्ष करू नयेत?",
+        paragraphs: [
+          "नेहमीपेक्षा खूप दम लागणे, छातीत दुखणे किंवा दडपण जाणवणे, चक्कर येणे किंवा हृदयाची धडधड अचानक अनियमित होणे अशी लक्षणं व्यायामादरम्यान किंवा नंतर जाणवली, तर व्यायाम थांबवा. बोलता येत असेल तरी ही चिन्हं दुर्लक्ष करू नका.",
+          "छातीत नव्याने वेदना किंवा दडपण, तीव्र श्वास घेण्याचा त्रास किंवा बेशुद्ध पडणे ही तातडीच्या मदतीची चिन्हं आहेत. छातीच्या त्रासासोबत थंड घाम, मळमळ किंवा हात, पाठ अथवा जबड्यात वेदना असू शकतात. अशी लक्षणं असल्यास वाट न पाहता आपत्कालीन वैद्यकीय मदत घ्या (भारतामध्ये ११२). इतर असामान्य लक्षणांसाठीही डॉक्टरांशी तातडीने संपर्क साधा; त्यांच्या मार्गदर्शनाशिवाय व्यायाम पुन्हा सुरू करू नका."
         ]
       },
       {
@@ -1289,6 +1353,21 @@ const articleEntries: ArticleInput[] = [
         url: "https://www.cdc.gov/physical-activity-basics/measuring/index.html"
       },
       {
+        title: "Develop a Physical Activity Plan for You",
+        publisher: "American Heart Association",
+        url: "https://www.heart.org/en/health-topics/cardiac-rehab/getting-physically-active/develop-a-physical-activity-plan-for-you"
+      },
+      {
+        title: "Warning Signs of a Heart Attack",
+        publisher: "American Heart Association",
+        url: "https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack"
+      },
+      {
+        title: "Emergency Response Support System (ERSS)",
+        publisher: "Ministry of Home Affairs, Government of India",
+        url: "https://www.mha.gov.in/emergency-response-support-system-erss/"
+      },
+      {
         title: "Getting Physically Active",
         publisher: "American Heart Association",
         url: "https://www.heart.org/en/health-topics/cardiac-rehab/getting-physically-active"
@@ -1299,20 +1378,31 @@ const articleEntries: ArticleInput[] = [
     slug: "exercise-age-wise-marathi",
     title: "वयानुसार शारीरिक हालचाल: मुलं, प्रौढ आणि ज्येष्ठांसाठी मार्गदर्शन",
     seoTitle: "वयानुसार व्यायाम: मुलं, प्रौढ आणि ज्येष्ठ",
-    excerpt: "५ ते १७ वर्षांची मुलं, प्रौढ आणि ६५ वर्षांवरील ज्येष्ठ यांच्यासाठी हालचालीची उद्दिष्टं कशी वेगळी आहेत ते उदाहरणांसह समजून घ्या.",
+    excerpt: "लहान बाळं, मुलं, प्रौढ आणि ६५ वर्षांवरील ज्येष्ठ यांच्यासाठी हालचालीची उद्दिष्टं कशी वेगळी आहेत ते उदाहरणांसह समजून घ्या.",
     category: "व्यायाम",
     tags: [
       "वयानुसार व्यायाम",
       "शारीरिक हालचाल",
       "तोलाचा सराव"
     ],
-    updatedAt: "2026-12-12",
+    updatedAt: "2026-12-25",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "वयोगटानुसार हालचालीची उद्दिष्टं आणि ज्येष्ठांसाठी तोलाच्या सरावाचं महत्त्व WHO आणि CDC यांच्या मार्गदर्शनाशी पडताळलं आहे.",
+      description: "पाच वर्षांखालील मुलांसह विविध वयोगटांतील हालचालीची उद्दिष्टं आणि ज्येष्ठांसाठी तोलाचा सराव WHO आणि CDC यांच्या मार्गदर्शनाशी पडताळले आहेत. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     sections: [
+      {
+        heading: "पाच वर्षांखालील मुलं: खेळातून रोजची हालचाल",
+        paragraphs: [
+          "WHO च्या निरोगी लहान मुलांसाठीच्या मार्गदर्शनानुसार या वयात ठरावीक व्यायामापेक्षा वयानुसार मोकळेपणाने खेळणं महत्त्वाचं आहे. दिवसभरात थोड्या थोड्या वेळाने हालचालीची संधी द्या."
+        ],
+        items: [
+          { title: "एक वर्षापेक्षा लहान बाळं", description: "दिवसातून अनेकदा मोठ्यांच्या देखरेखीखाली जमिनीवर खेळू द्या. अजून स्वतः एका ठिकाणाहून दुसरीकडे जाऊ न शकणाऱ्या बाळाला जागं असताना देखरेखीखाली थोडा थोडा वेळ पोटावर ठेवून खेळण्याची संधी द्या; दिवसात मिळून किमान ३० मिनिटं ही WHO ची शिफारस आहे. झोपताना मात्र बाळाला पाठीवर झोपवा." },
+          { title: "१ ते २ वर्षं", description: "दिवसभरात मिळून किमान १८० मिनिटं वेगवेगळ्या प्रकारची हालचाल, हलक्या ते मध्यम आणि जोरदार खेळांसह, सुचवली आहे. सुरक्षित जागेत चालणं किंवा मोठा चेंडू ढकलणं यांसारख्या वयानुसार खेळांचा त्यात समावेश होऊ शकतो." },
+          { title: "३ ते ४ वर्षं", description: "दिवसभरात मिळून किमान १८० मिनिटं हालचाल; त्यापैकी किमान ६० मिनिटं मध्यम ते जोरदार हालचाल, जसं धावणं किंवा नाचणं. सगळी हालचाल एकाच वेळी करायची नाही." }
+        ]
+      },
       {
         heading: "५ ते १७ वर्षं: खेळातून हालचाल",
         paragraphs: [
@@ -1334,7 +1424,7 @@ const articleEntries: ArticleInput[] = [
       {
         heading: "घरातल्या प्रत्येकासाठी एकच नियम नको",
         paragraphs: [
-          "मुलासाठी आवडीचा मैदानी खेळ, प्रौढासाठी सोयीच्या वेळी चालणं आणि ज्येष्ठांसाठी क्षमतेनुसार हालचाल, अशी वेगवेगळी निवड करा. सगळ्यांनी एकाच वेगाने किंवा तेवढाच वेळ हलण्याची गरज नाही. या लेखात ५ वर्षांखालील मुलांची उद्दिष्टं दिलेली नाहीत; त्यांच्यासाठी WHO चं स्वतंत्र मार्गदर्शन आहे."
+          "मुलासाठी आवडीचा मैदानी खेळ, प्रौढासाठी सोयीच्या वेळी चालणं आणि ज्येष्ठांसाठी क्षमतेनुसार हालचाल, अशी वेगवेगळी निवड करा. सगळ्यांनी एकाच वेगाने किंवा तेवढाच वेळ हलण्याची गरज नाही. मुलांच्या आरोग्याची किंवा वाढीची विशेष अडचण असल्यास कोणता खेळ सुरक्षित आहे ते बालरोगतज्ज्ञांना विचारा."
         ]
       }
     ],
@@ -1351,6 +1441,21 @@ const articleEntries: ArticleInput[] = [
       }
     ],
     references: [
+      {
+        title: "Guidelines on physical activity, sedentary behaviour and sleep for children under 5 years of age",
+        publisher: "World Health Organization (WHO)",
+        url: "https://www.who.int/publications/i/item/9789241550536"
+      },
+      {
+        title: "Physical activity recommendations by age",
+        publisher: "World Health Organization Regional Office for Europe",
+        url: "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity"
+      },
+      {
+        title: "Making sure newborns and children under 5 years sleep safely",
+        publisher: "World Health Organization (WHO)",
+        url: "https://www.who.int/tools/your-life-your-health/life-phase/newborns-and-children-under-5-years/making-sure-newborns-and-children-under-5-years-sleep-safely"
+      },
       {
         title: "WHO guidelines on physical activity and sedentary behaviour",
         publisher: "World Health Organization (WHO)",
