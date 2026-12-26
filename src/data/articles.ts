@@ -494,10 +494,10 @@ const articleEntries: ArticleInput[] = [
       "चालणे",
       "व्यायामाची सुरुवात"
     ],
-    updatedAt: "2026-12-11",
+    updatedAt: "2026-12-26",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "चालण्याची सुरुवात आणि व्यायामापूर्वीची खबरदारी CDC व अमेरिकन डायबिटीज असोसिएशनच्या मार्गदर्शनाशी पडताळली आहे.",
+      description: "चालण्याची सुरुवात, पायांची काळजी आणि व्यायामापूर्वीची खबरदारी CDC, NIDDK व अमेरिकन डायबिटीज असोसिएशनच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false
     },
     content: [
@@ -525,6 +525,13 @@ const articleEntries: ArticleInput[] = [
         ]
       },
       {
+        heading: "चालताना आणि चालून आल्यावर पायांची काळजी",
+        paragraphs: [
+          "मधुमेहामुळे काही लोकांच्या पायांची संवेदना कमी होऊ शकते. पायाला जखम किंवा फोड आला तरी तो दुखेलच असं नाही. त्यामुळे घरात किंवा बाहेर अनवाणी चालू नका. चालायला जाताना पायाला नीट बसणारे, न घासणारे बूट आणि मोजे वापरा. बुटात खडा किंवा दुसरी टोचणारी वस्तू नाही ना, ते आधी पाहा.",
+          "दररोज पायांची त्वचा, तळपाय आणि बोटांमधली जागा नीट पाहा. ही सवय लक्षात राहण्यासाठी संध्याकाळी बूट काढल्यावर पाय पाहू शकता. तळपाय दिसत नसेल तर आरसा वापरा किंवा घरच्यांची मदत घ्या. नवीन फोड, जखम, सूज किंवा त्वचेच्या रंगात बदल दिसला तर पुढच्या नियमित भेटीची वाट न पाहता लगेच डॉक्टरांशी संपर्क साधा. दुखत नाही म्हणून दुर्लक्ष करू नका."
+        ]
+      },
+      {
         heading: "हलका सराव म्हणजे पूर्ण व्यायामयोजना नाही",
         paragraphs: [
           "थोडं चालणं हा पहिला टप्पा आहे. श्वासाचा सराव किंवा अंग ताणण्याचे व्यायाम हा चालण्यासारख्या हालचालीचा पर्याय नाहीत. चालण्याव्यतिरिक्त कोणते प्रकार आहेत, हे समजून घेण्यासाठी खालील मधुमेह आणि व्यायामाचा मार्गदर्शक वाचा."
@@ -548,6 +555,16 @@ const articleEntries: ArticleInput[] = [
         title: "Get Active",
         publisher: "Centers for Disease Control and Prevention (CDC)",
         url: "https://www.cdc.gov/diabetes/living-with/physical-activity.html"
+      },
+      {
+        title: "Your Feet and Diabetes",
+        publisher: "Centers for Disease Control and Prevention (CDC)",
+        url: "https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+      },
+      {
+        title: "Diabetes & Foot Problems",
+        publisher: "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
+        url: "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems"
       },
       {
         title: "See Your Doctor",
