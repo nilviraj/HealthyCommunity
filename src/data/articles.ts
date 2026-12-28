@@ -593,7 +593,7 @@ const articleEntries: ArticleInput[] = [
       "मधुमेह",
       "रक्तातील साखर",
     ],
-    updatedAt: "2026-12-03",
+    updatedAt: "2026-12-28",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
       description: "पाणी व पेयांची निवड, द्रवपदार्थांचे प्रमाण आणि मधुमेहाची लक्षणे यांबाबतचे दावे खाली दिलेल्या आरोग्य स्रोतांशी पडताळले आहेत.",
@@ -616,7 +616,8 @@ const articleEntries: ArticleInput[] = [
       {
         heading: "पाणी पिण्याचे प्रमाण कधी डॉक्टरांना विचारावे?",
         paragraphs: [
-          "मूत्रपिंडाचा आजार गंभीर टप्प्यात असेल किंवा डायलिसिस सुरू असेल, तर तुमच्यासाठी किती द्रवपदार्थ योग्य आहेत ते उपचार करणाऱ्या डॉक्टरांना विचारा. डॉक्टरांनी मर्यादा सांगितली असेल, तर ती पाळा. स्वतःहून पाणी वाढवू नका.",
+          "मूत्रपिंडाचा आजार गंभीर टप्प्यात असेल, डायलिसिस सुरू असेल किंवा हार्ट फेल्युअरचा आजार असल्याचे डॉक्टरांनी सांगितले असेल, तर दिवसाला किती द्रवपदार्थ घ्यावेत ते उपचार करणाऱ्या डॉक्टरांना विचारा. काही रुग्णांना द्रवपदार्थांवर मर्यादा ठेवावी लागते; ही मर्यादा प्रत्येकासाठी सारखी नसते. स्वतःहून पाणी वाढवू किंवा कमी करू नका.",
+          "डायलिसिस सुरू असेल आणि डॉक्टरांनी द्रवपदार्थांची मर्यादा सांगितली असेल, तर हिशेबात फक्त पाणी धरू नका. दूध, चहा, सूप, आमटीचा पातळ रस आणि वितळलेला बर्फही त्यात येतो. रोजच्या चहाचा कप किंवा पाण्याचा पेला किती मि.ली.चा आहे हे एकदा मोजून ठेवा. तुमच्या उपचार पथकाने दिलेल्या मर्यादेनुसार नोंद ठेवा.",
         ]
       },
       {
@@ -653,6 +654,16 @@ const articleEntries: ArticleInput[] = [
         title: "Healthy Hydration and Your Kidneys",
         publisher: "National Kidney Foundation (NKF)",
         url: "https://www.kidney.org/kidney-topics/hydrate",
+      },
+      {
+        title: "Lifestyle Changes for Heart Failure",
+        publisher: "American Heart Association (AHA)",
+        url: "https://www.heart.org/en/health-topics/heart-failure/treatment-options-for-heart-failure/lifestyle-changes-for-heart-failure",
+      },
+      {
+        title: "Hemodialysis and Your Diet",
+        publisher: "National Kidney Foundation (NKF)",
+        url: "https://www.kidney.org/kidney-topics/hemodialysis-and-your-diet",
       },
       {
         title: "Symptoms & Causes of Diabetes",
