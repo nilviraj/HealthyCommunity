@@ -866,7 +866,7 @@ const articleEntries: ArticleInput[] = [
     excerpt: "लवकर उठण्यासाठी झोप कमी करू नका. कामाची वेळ बदलत असली तरी उठल्यावर करता येतील अशा तीन छोट्या सवयी निवडा.",
     category: "जीवनशैली",
     tags: ["सकाळ", "दिनचर्या", "आरोग्य"],
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-29",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
       description: "झोप आणि पाळीच्या कामाबद्दलची माहिती CDC आणि NIOSH यांच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
@@ -881,6 +881,13 @@ const articleEntries: ArticleInput[] = [
         paragraphs: [
           "CDC नुसार, १८ ते ६० वयोगटातील प्रौढांना दररोज किमान सात तास झोपेची शिफारस आहे. झोप किती झाली याबरोबरच ती कशी झाली हेही महत्त्वाचं आहे. कामाची वेळ ठरलेली असेल तर शक्य तितक्या नियमित वेळी झोपा आणि उठा.",
           "रात्रपाळी संपली की सकाळ ही झोपेची वेळ असू शकते. अशा दिवशी सकाळची कामं उरकण्यासाठी झोप पुढे ढकलण्याऐवजी उठल्यावर आपली छोटी दिनचर्या करा.",
+        ],
+      },
+      {
+        heading: "रात्रपाळीनंतर झोप आणि प्रवासाची काळजी",
+        paragraphs: [
+          "दिवसा झोपायचं असल्यास खिडकीला जाड पडदा लावून खोली शक्य तितकी अंधारी आणि शांत ठेवा. घरच्यांना झोपेची वेळ आधी सांगा, म्हणजे त्या वेळेत शक्य तितका व्यत्यय टाळता येईल.",
+          "रात्रपाळी संपल्यावर डुलकी येत असेल तर स्वतः वाहन चालवू नका. घरच्यांची मदत घ्या किंवा दुसऱ्या वाहनाने घरी जाण्याची सोय करा. वाहन चालवताना झोप येऊ लागली तर सुरक्षित ठिकाणी थांबा. चहा-कॉफी घेतली म्हणजे वाहन चालवणं सुरक्षित झालं असं समजू नका.",
         ],
       },
       {
@@ -906,6 +913,7 @@ const articleEntries: ArticleInput[] = [
     references: [
       { title: "About Sleep", publisher: "Centers for Disease Control and Prevention (CDC)", url: "https://www.cdc.gov/sleep/about/index.html" },
       { title: "Coping with the Night and Evening Shifts: Sleep", publisher: "CDC / National Institute for Occupational Safety and Health (NIOSH)", url: "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod9/05.html" },
+      { title: "Preventing Crashes: Drowsy Driving", publisher: "CDC / National Institute for Occupational Safety and Health (NIOSH)", url: "https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod11/05.html" },
     ],
   },
   {
