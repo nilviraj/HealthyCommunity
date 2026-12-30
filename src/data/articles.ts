@@ -1107,10 +1107,10 @@ const articleEntries: ArticleInput[] = [
     excerpt: "सलग अर्धा तास मिळत नसेल तरी चालायला सुरुवात करता येते. जवळची कामं, प्रवासाचा एखादा टप्पा किंवा घराजवळची छोटी फेरी वापरून पाहा.",
     category: "व्यायाम",
     tags: ["चालणे", "सर्वसाधारण व्यायाम", "आरोग्य"],
-    updatedAt: "2026-12-15",
+    updatedAt: "2026-12-30",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "चालण्याचे फायदे, सुरुवात आणि चालण्याचा वेग याबद्दलची माहिती NHS च्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
+      description: "चालण्याचे फायदे, सुरुवात आणि वेग याबद्दलची माहिती NHS च्या मार्गदर्शनाशी, तर उष्णतेतील खबरदारी CDC आणि भारताच्या NCDC च्या सूचनांशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false,
     },
     content: [
@@ -1132,6 +1132,13 @@ const articleEntries: ArticleInput[] = [
           "भरभर चालताना बोलता येतं, पण गाणं म्हणणं कठीण जातं, ही मध्यम जोराची साधी खूण आहे. अशा वेगातली छोटी फेरीही आठवड्याच्या एकूण हालचालीत मोजता येते.",
         ],
       },
+      {
+        heading: "उन्हाळ्यात चालण्याची वेळ कशी ठरवावी?",
+        paragraphs: [
+          "कडक उन्हात दुपारी भरभर चालण्याऐवजी तापमान कमी असताना सकाळी किंवा संध्याकाळी फेरी मारा. उष्णतेची लाट असेल तर बाहेरची फेरी पुढे ढकला किंवा घरातल्या थंड, हवेशीर जागेत थोडं चाला. बाहेर पडताना पाणी जवळ ठेवा आणि नियमित पाणी प्या; डॉक्टरांनी द्रवपदार्थांची मर्यादा सांगितली असेल तर ती पाळा.",
+          "उन्हात चालताना चक्कर आली, अशक्तपणा जाणवला किंवा मळमळ झाली तर चालणं थांबवा, थंड जागेत जा आणि वैद्यकीय मदत घ्या. उन्हात असताना एखादी व्यक्ती गोंधळलेली दिसली किंवा बेशुद्ध पडली तर तातडीची वैद्यकीय मदत घ्या.",
+        ],
+      },
     ],
     relatedArticles: [
       { title: "वयानुसार शारीरिक हालचाल", description: "वयोगटानुसार चालण्यासोबत ताकद आणि तोलाचा सराव कसा जोडावा ते पाहा.", href: "/articles/exercise-age-wise-marathi" },
@@ -1139,6 +1146,8 @@ const articleEntries: ArticleInput[] = [
     ],
     references: [
       { title: "Walking for health", publisher: "National Health Service (NHS)", url: "https://www.nhs.uk/live-well/exercise/walking-for-health/" },
+      { title: "Heat and Athletes", publisher: "Centers for Disease Control and Prevention (CDC)", url: "https://www.cdc.gov/heat-health/risk-factors/heat-and-athletes.html" },
+      { title: "Public Health Advisory: Extreme Heat/Heatwave", publisher: "National Centre for Disease Control (NCDC), Government of India", url: "https://ncdc.mohfw.gov.in/uploads/pdf/heat2.pdf#page=3" },
     ],
   },
   {
