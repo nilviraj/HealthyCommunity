@@ -927,10 +927,10 @@ const articleEntries: ArticleInput[] = [
       "निरोगी सवयी",
       "पोषण",
     ],
-    updatedAt: "2026-12-19",
+    updatedAt: "2026-12-31",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
-      description: "आहारातील विविधता, साखर व मीठ आणि पॅकेटवरील पोषणमाहितीबाबतचं मार्गदर्शन ICMR-राष्ट्रीय पोषण संस्था आणि WHO यांच्या मार्गदर्शिकांशी पडताळलं आहे.",
+      description: "आहारातील विविधता, साखर व मीठ आणि पॅकेटवरील पोषणमाहितीबाबतचं मार्गदर्शन ICMR-राष्ट्रीय पोषण संस्था आणि WHO यांच्या मार्गदर्शिकांशी, तर अन्नाच्या सुरक्षित साठवणीची माहिती WHO आणि FDA यांच्या सूचनांशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
       medicallyReviewed: false,
     },
     sections: [
@@ -973,6 +973,13 @@ const articleEntries: ArticleInput[] = [
         ]
       },
       {
+        heading: "शिजवलेलं अन्न सुरक्षित कसं ठेवाल?",
+        paragraphs: [
+          "स्वयंपाकाआधी हात साबणाने धुवा. फळं आणि भाज्या स्वच्छ पाण्याने धुवा. कच्चं मांस किंवा मासे हाताळण्यासाठी वापरलेली भांडी आणि चाकू स्वच्छ धुतल्याशिवाय शिजवलेल्या अन्नासाठी वापरू नका.",
+          "उरलेला भात, वरण किंवा शिजवलेली भाजी लहान, उथळ आणि झाकण असलेल्या डब्यांत भरून शिजवल्यापासून दोन तासांच्या आत फ्रिजमध्ये (४ अंश सेल्सिअस किंवा त्यापेक्षा कमी तापमानात) ठेवा. सभोवतालचं तापमान ३२ अंश सेल्सिअसपेक्षा जास्त असेल तर एका तासाच्या आत ठेवा. ही वेळ उलटून अन्न बाहेरच राहिलं असेल तर ते खाऊ नका; वास चांगला येतोय म्हणून अन्न सुरक्षित आहे असं समजू नका. फ्रिज नसेल तर त्या वेळच्या जेवणापुरतंच शिजवणं हा सोपा पर्याय आहे.",
+        ],
+      },
+      {
         heading: "उद्याच्या जेवणात एक बदल करून पाहा",
         paragraphs: [
           "उद्या भाकरी-भाजी असेल तर त्यासोबत मटकीची उसळ घ्या. वरण-भात असेल तर एक भाजी जोडा. जेवण वेगळं बनवण्यापेक्षा नेहमीच्या ताटात एक पदार्थ जोडणं सोपं पडतं.",
@@ -1007,7 +1014,10 @@ const articleEntries: ArticleInput[] = [
         title: "Healthy diet",
         publisher: "World Health Organization (WHO)",
         url: "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
-      }
+      },
+      { title: "Five keys to safer food", publisher: "World Health Organization (WHO)", url: "https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf#page=1" },
+      { title: "Leftovers: The Gift that Keeps on Giving", publisher: "FoodSafety.gov (U.S. government)", url: "https://www.foodsafety.gov/blog/leftovers-gift-keeps-giving" },
+      { title: "Are You Storing Food Safely?", publisher: "U.S. Food and Drug Administration (FDA)", url: "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely" },
     ],
   },
   {
