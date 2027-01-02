@@ -8,13 +8,13 @@ import Disclaimer from "@/components/Disclaimer";
 import RelatedLinks from "@/components/RelatedLinks";
 
 export const metadata: Metadata = {
-  title: "मिलेट्स म्हणजे काय? मराठी नावे, प्रकार आणि वापर",
+  title: "मिलेट्स म्हणजे काय? मराठी नावे व प्रकार चित्रांसह",
   description:
-    "नाचणी, वरी, कोदो, कांगणी, लिटल मिलेट आणि ब्राऊनटॉप मिलेटची ओळख, शास्त्रीय नावे, स्वयंपाकातील वापर आणि संतुलित आहारातील स्थान.",
-  keywords: ["मिलेट्स म्हणजे काय", "मिलेट मराठी नाव", "नाचणी", "वरी", "लिटल मिलेट मराठी"],
+    "ज्वारी, बाजरी, नाचणी, भगर, सावा आणि इतर मिलेट्सची मराठी-इंग्रजी नावे तक्त्यात पाहा. सहा प्रकारांची चित्रे, शास्त्रीय नावे आणि स्वयंपाकातील उपयोग जाणून घ्या.",
+  keywords: ["मिलेट्स म्हणजे काय", "millets in Marathi", "मिलेट्सची मराठी नावे", "ज्वारी", "बाजरी", "नाचणी"],
   openGraph: {
-    title: "मिलेट्स म्हणजे काय? मराठी नावे, प्रकार आणि वापर",
-    description: "मिलेट्स ओळखण्यासाठी स्थानिक आणि शास्त्रीय नावे, तसेच रोजच्या जेवणातील व्यावहारिक उपयोग.",
+    title: "मिलेट्स म्हणजे काय? मराठी नावे व प्रकार चित्रांसह",
+    description: "ज्वारी, बाजरी, नाचणी व इतर मिलेट्सची मराठी-इंग्रजी नावे आणि सहा प्रकारांची चित्रे.",
     url: "/millets",
   },
   alternates: { canonical: "/millets" },
@@ -22,18 +22,18 @@ export const metadata: Metadata = {
 
 const milletHighlights = [
   {
-    title: "वरी / सावा (Barnyard Millet)",
+    title: "भगर / शामुल (Barnyard Millet)",
     botanicalName: "Echinochloa frumentacea",
     imageSrc: "/images/millets/barnyard-millet.jpg",
-    imageAlt: "वरी किंवा बार्नयार्ड मिलेटची कणसे आणि दाणे",
+    imageAlt: "बार्नयार्ड मिलेटची कणसे आणि दाणे",
     imageCredit: "Roger Culos / Wikimedia Commons (CC BY-SA 4.0)",
     imageSource: "https://commons.wikimedia.org/wiki/File:Echinochloa_frumentacea_MHNT.BOT.2013.22.37.jpg",
-    uses: "महाराष्ट्रात वरी हा उपवासातील भात म्हणून परिचित आहे. खिचडी, भातासारखा प्रकार किंवा पेज करता येते.",
+    uses: "भारतीय मिलेट्स संशोधन संस्थेच्या (IIMR) यादीत यासाठी भगर आणि शामुल ही नावे दिली आहेत. बाजारात वरी किंवा उपवासाचा भात नावाने विकल्या जाणाऱ्या धान्याचा प्रकार पॅकेटवर तपासा. खिचडी किंवा पेज करता येते.",
     benefit: "यातील फायबर पचन नियमित ठेवण्यास आणि जेवणानंतर जास्त वेळ पोट भरल्यासारखे वाटण्यास मदत करू शकते. लोह शरीरात हिमोग्लोबिन तयार करण्यासाठी आवश्यक असते.",
     nutrition: { protein: "६.२ ग्रॅम", fibre: "१०.१ ग्रॅम", calcium: "२० मिग्रॅ", iron: "१५ मिग्रॅ", phosphorus: "२९३ मिग्रॅ" },
   },
   {
-    title: "नाचणी / रागी (Finger Millet)",
+    title: "नाचणी / नागली (Finger Millet / Ragi)",
     botanicalName: "Eleusine coracana",
     imageSrc: "/images/millets/finger-millet.jpg",
     imageAlt: "नाचणी किंवा फिंगर मिलेटची कणसे आणि दाणे",
@@ -55,24 +55,24 @@ const milletHighlights = [
     nutrition: { protein: "८.३ ग्रॅम", fibre: "९.३ ग्रॅम", calcium: "२७ मिग्रॅ", iron: "०.६ मिग्रॅ", phosphorus: "१८९ मिग्रॅ" },
   },
   {
-    title: "कांगणी (Foxtail Millet)",
+    title: "कांग / राळा (Foxtail Millet)",
     botanicalName: "Setaria italica",
     imageSrc: "/images/millets/foxtail-millet.jpg",
     imageAlt: "कांगणी किंवा फॉक्सटेल मिलेटची कणसे आणि दाणे",
     imageCredit: "Roger Culos / Wikimedia Commons (CC BY-SA 4.0)",
     imageSource: "https://commons.wikimedia.org/wiki/File:Setaria_italica_MHNT.BOT.2015.34.19.jpg",
     uses: "दाण्यांपासून उपमा, खिचडी किंवा पुलाव करता येतो; पीठाचा वापर डोसा किंवा इतर मिश्र पिठांत करता येतो.",
-    benefit: "या सहा प्रकारांमध्ये कांगणीत प्रथिनांचे प्रमाण तुलनेने जास्त आहे. प्रथिने शरीरातील स्नायू आणि ऊतींच्या देखभालीसाठी आवश्यक असतात.",
+    benefit: "या सहा प्रकारांमध्ये फॉक्सटेल मिलेटमध्ये प्रथिनांचे प्रमाण तुलनेने जास्त आहे. प्रथिने शरीरातील स्नायू आणि ऊतींच्या देखभालीसाठी आवश्यक असतात.",
     nutrition: { protein: "१२.३ ग्रॅम", fibre: "८ ग्रॅम", calcium: "३१ मिग्रॅ", iron: "१.१ मिग्रॅ", phosphorus: "२५८ मिग्रॅ" },
   },
   {
-    title: "लिटल मिलेट / कुटकी (Little Millet)",
+    title: "सावा / हळवी (Little Millet)",
     botanicalName: "Panicum sumatrense",
     imageSrc: "/images/millets/little-millet.jpg",
-    imageAlt: "लिटल मिलेट किंवा कुटकीचे दाणे",
+    imageAlt: "लिटल मिलेटचे दाणे",
     imageCredit: "Tonynirappathu / Wikimedia Commons (CC BY 4.0)",
     imageSource: "https://commons.wikimedia.org/wiki/File:Little_Millet.jpg",
-    uses: "लहान दाण्यांचे हे मिलेट खिचडी, पेज, उपमा किंवा भातासारखे शिजवता येते. पॅकेटवरील शास्त्रीय नाव पाहून प्रकार निश्चित करा.",
+    uses: "IIMR च्या यादीनुसार सावा, हळवी ही मराठी नावे, तर कुटकी हे हिंदी नाव आहे. लहान दाण्यांचे हे मिलेट खिचडी, पेज किंवा उपम्यासाठी वापरता येते. पॅकेटवरील शास्त्रीय नाव पाहून प्रकार निश्चित करा.",
     benefit: "यातील प्रथिने, फायबर आणि लोह रोजच्या आहारातील पोषक विविधता वाढवू शकतात. फायबर पचनासाठी उपयुक्त ठरते.",
     nutrition: { protein: "७.७ ग्रॅम", fibre: "७.६ ग्रॅम", calcium: "१७ मिग्रॅ", iron: "९.३ मिग्रॅ", phosphorus: "२०७ मिग्रॅ" },
   },
@@ -89,6 +89,18 @@ const milletHighlights = [
   },
 ];
 
+const milletNameRows = [
+  { marathi: "ज्वारी", english: "Sorghum", image: null },
+  { marathi: "बाजरी", english: "Pearl millet", image: null },
+  { marathi: "नाचणी / नागली", english: "Finger millet (Ragi)", image: milletHighlights[1] },
+  { marathi: "भगर / शामुल", english: "Barnyard millet", image: milletHighlights[0] },
+  { marathi: "सावा / हळवी", english: "Little millet (Kutki)", image: milletHighlights[4] },
+  { marathi: "कोद्रा", english: "Kodo millet", image: milletHighlights[2] },
+  { marathi: "कांग / राळा", english: "Foxtail millet", image: milletHighlights[3] },
+  { marathi: "वरी", english: "Proso millet", image: null },
+  { marathi: "ब्राऊनटॉप मिलेट", english: "Browntop millet", image: milletHighlights[5] },
+];
+
 const usageTips = [
   "ओळखीच्या धान्याचा काही भाग मिलेटने बदला; एकदम संपूर्ण आहार बदलू नका.",
   "मिलेटसोबत भरपूर भाज्या आणि डाळ, कडधान्य, अंडी किंवा इतर प्रथिनांचा स्रोत जोडा.",
@@ -99,10 +111,10 @@ const usageTips = [
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "मिलेट्स म्हणजे काय? मराठी नावे, प्रकार आणि वापर",
-  description: "मिलेट्सची मराठी व शास्त्रीय नावे आणि संतुलित आहारातील व्यावहारिक वापर.",
+  headline: "मिलेट्स म्हणजे काय? मराठी नावे व प्रकार चित्रांसह",
+  description: "ज्वारी, बाजरी, नाचणी व इतर मिलेट्सची मराठी-इंग्रजी नावे, सहा प्रकारांची चित्रे आणि व्यावहारिक उपयोग.",
   inLanguage: "mr-IN",
-  dateModified: "2026-09-19",
+  dateModified: "2027-01-02",
   mainEntityOfPage: "https://www.healthycommunity.in/millets",
 };
 
@@ -120,7 +132,7 @@ export default function MilletsPage() {
         <HeroBanner
           eyebrow="मिलेट्स"
           title="मिलेट्स म्हणजे काय?"
-          description="मिलेट्स म्हणजे बाजरीसदृश लहान दाण्यांची अनेक तृणधान्ये. प्रत्येक प्रकाराचे नाव, चव आणि उपयोग वेगळा असतो; ते संतुलित आहारातील धान्याचा एक पर्याय आहेत, औषध नाहीत."
+          description="मिलेट्स (भरड तृणधान्ये) या गटात ज्वारी, बाजरी, नाचणी आणि इतर लहान दाण्यांची धान्ये येतात. प्रत्येक प्रकाराची चव आणि वापर वेगळा आहे. ही संतुलित आहारातील धान्ये आहेत, औषध नाहीत."
         />
       </div>
 
@@ -130,14 +142,45 @@ export default function MilletsPage() {
           <div>
             <h2 className="text-xl font-bold text-amber-950 dark:text-amber-100">नावे प्रदेशानुसार बदलतात</h2>
             <p className="mt-2 leading-relaxed text-amber-900 dark:text-amber-200">
-              एकाच स्थानिक नावाचा वापर वेगवेगळ्या धान्यांसाठी होऊ शकतो. खरेदी करताना पॅकेटवरील इंग्रजी आणि शास्त्रीय नाव तपासल्यास योग्य प्रकार ओळखणे सोपे जाते.
+              वरी, सावा, भगर यांसारखी नावे प्रदेशानुसार वेगवेगळ्या धान्यांसाठी वापरली जातात. खालील तक्ता IIMR च्या नावांच्या यादीवर आधारित आहे; खरेदी करताना पॅकेटवरील इंग्रजी आणि शास्त्रीय नाव तपासून प्रकार निश्चित करा.
             </p>
           </div>
         </div>
       </section>
 
+      <section className="mt-8" aria-labelledby="millet-name-heading">
+        <h2 id="millet-name-heading" className="text-2xl font-bold text-slate-900 dark:text-white">मिलेट्सची मराठी आणि इंग्रजी नावे</h2>
+        <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700">
+          <table className="w-full text-left text-sm sm:text-base">
+            <thead className="bg-slate-100 text-slate-900 dark:bg-slate-800 dark:text-white">
+              <tr>
+                <th scope="col" className="p-3 font-semibold">मराठी नाव</th>
+                <th scope="col" className="p-3 font-semibold">English name</th>
+                <th scope="col" className="p-3 font-semibold">चित्र</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-200 dark:divide-slate-700">
+              {milletNameRows.map((row) => (
+                <tr key={row.english} className="text-slate-700 dark:text-slate-300">
+                  <th scope="row" className="p-3 align-middle font-semibold text-slate-900 dark:text-white">{row.marathi}</th>
+                  <td className="p-3 align-middle">{row.english}</td>
+                  <td className="p-3 align-middle">
+                    {row.image ? (
+                      <Image src={row.image.imageSrc} alt={row.image.imageAlt} width={56} height={56} className="h-14 w-14 rounded object-cover" />
+                    ) : (
+                      <span className="text-xs text-slate-500 dark:text-slate-400">—</span>
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-400">नावांचा संदर्भ: <a href="https://www.millets.res.in/farmer/2024/1Latest-Millet-Production-and-Process-Tech.pdf#page=8" target="_blank" rel="noreferrer" className="underline underline-offset-2">ICAR–IIMR, मिलेट्सची विविध भाषांतील नावे</a>. <a href="https://millets.res.in/millets_info.php" target="_blank" rel="noreferrer" className="underline underline-offset-2">IIMR ची प्रादेशिक नावांची यादी</a> देखील पाहा. तक्त्यातील सहा छायाचित्रांचे मूळ स्रोत व शास्त्रीय नावे खालील तपशीलात दिले आहेत. चित्र नसलेल्या धान्यांसाठी अंदाजे चित्र वापरलेले नाही.</p>
+      </section>
+
       <section className="mt-12">
-        <h2 className="text-3xl font-bold text-slate-900 dark:text-white">मिलेट्सचे प्रमुख प्रकार</h2>
+        <h2 className="text-3xl font-bold text-slate-900 dark:text-white">मिलेट्सचे सहा प्रकार: चित्रे, पोषणमूल्ये आणि उपयोग</h2>
         <div className="mt-4 rounded-2xl border border-blue-200 bg-blue-50 p-4 text-sm leading-relaxed text-blue-900 dark:border-blue-900 dark:bg-blue-950/30 dark:text-blue-200">
           खालील पोषणमूल्ये <strong>प्रति १०० ग्रॅम कच्च्या धान्यासाठी</strong> आहेत. प्रकार, हवामान, प्रक्रिया आणि ब्रँडनुसार प्रत्यक्ष मूल्ये बदलू शकतात. शिजवलेल्या १०० ग्रॅममधील मूल्ये पाण्यामुळे यापेक्षा वेगळी असतात.
         </div>
@@ -218,7 +261,7 @@ export default function MilletsPage() {
           <li><a className="underline underline-offset-4 hover:text-emerald-700" href="https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2024.1346869/full" target="_blank" rel="noreferrer">Frontiers in Nutrition: आठ प्रकारच्या मिलेट्सची पोषणमूल्ये, 2024</a></li>
           <li><a className="underline underline-offset-4 hover:text-emerald-700" href="https://www.fao.org/millets-2023/en" target="_blank" rel="noreferrer">Food and Agriculture Organization: International Year of Millets</a></li>
         </ul>
-        <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">माहिती अद्ययावत: १९ सप्टेंबर २०२६</p>
+        <p className="mt-4 text-sm text-slate-500 dark:text-slate-400">माहिती अद्ययावत: २ जानेवारी २०२७</p>
       </section>
 
       <RelatedLinks

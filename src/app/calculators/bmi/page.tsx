@@ -2,22 +2,22 @@
 import BmiClient from "./BmiClient";
 
 export const metadata: Metadata = {
-  title: "BMI कॅल्क्युलेटर",
+  title: "BMI Calculator मराठी: उंची व वजनावरून BMI मोजा",
   description:
-    "उंची आणि वजनावर आधारित BMI मोजा आणि आपल्या वजन श्रेणीचे साधे मूल्यमापन करा.",
+    "उंची आणि वजन टाकून BMI (Body Mass Index) मोजा. BMI कसा काढतात, प्रौढांच्या वजन श्रेणी आणि या मोजमापाच्या मर्यादा मराठीत समजून घ्या.",
   alternates: { canonical: "/calculators/bmi" },
   openGraph: {
-    title: "BMI कॅल्क्युलेटर",
+    title: "BMI Calculator मराठी: उंची व वजनावरून BMI मोजा",
     description:
-      "उंची आणि वजनावर आधारित BMI मोजा आणि आपल्या वजन श्रेणीचे साधे मूल्यमापन करा.",
+      "उंची आणि वजन टाकून BMI (Body Mass Index) मोजा. BMI कसा काढतात, प्रौढांच्या वजन श्रेणी आणि या मोजमापाच्या मर्यादा मराठीत समजून घ्या.",
     url: "/calculators/bmi",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "BMI कॅल्क्युलेटर",
+    title: "BMI Calculator मराठी: उंची व वजनावरून BMI मोजा",
     description:
-      "उंची आणि वजनावर आधारित BMI मोजा आणि आपल्या वजन श्रेणीचे साधे मूल्यमापन करा.",
+      "उंची आणि वजन टाकून BMI (Body Mass Index) मोजा. BMI कसा काढतात, प्रौढांच्या वजन श्रेणी आणि या मोजमापाच्या मर्यादा मराठीत समजून घ्या.",
   },
 };
 
