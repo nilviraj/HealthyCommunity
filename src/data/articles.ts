@@ -776,7 +776,7 @@ const articleEntries: ArticleInput[] = [
       "आरोग्य",
       "सवयी"
     ],
-    updatedAt: "2026-12-23",
+    updatedAt: "2027-01-02",
     reviewStatus: {
       label: "विश्वसनीय स्रोतांसह संपादकीय तपासणी",
       description: "आहार, हालचाल, झोप आणि तंबाखूचे धोके याबाबतची माहिती ICMR-NIN, WHO, CDC आणि भारताच्या राष्ट्रीय तंबाखू नियंत्रण कार्यक्रमाच्या मार्गदर्शनाशी पडताळली आहे. हा लेख वैद्यकीय तज्ज्ञाने तपासलेला नाही.",
@@ -833,6 +833,16 @@ const articleEntries: ArticleInput[] = [
         title: "तणाव कमी करण्याचे सोपे उपाय",
         description: "ताण वाढल्यावर कोणती छोटी पावलं घेता येतील ते वाचा.",
         href: "/articles/stress-management-marathi"
+      },
+      {
+        title: "आरोग्याची सवय मध्येच सुटली? पुन्हा सुरू करा",
+        description: "अडथळा ओळखून सोपा पर्याय ठरवा आणि सवय टिकवा.",
+        href: "/articles/healthy-habits-sustained-marathi"
+      },
+      {
+        title: "रोज चालायला सुरुवात कशी कराल?",
+        description: "कामाच्या दिवसात छोटी फेरी आणि सुरक्षित सुरुवात यासाठी पर्याय.",
+        href: "/articles/walking-benefits-marathi"
       }
     ],
     references: [
